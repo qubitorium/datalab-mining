@@ -6,47 +6,6 @@
    Strict Bans: ZERO radio dots near titles, ZERO purple gradients, ZERO emojis
    ========================================================================== */
 
-[data-theme="dark"] {
-  --bg-canvas: #080A09;
-  --bg-recessed: #0E1210;
-  --bg-elevated: #141917;
-  --glass-bg: rgba(16, 21, 19, 0.72);
-  --glass-bg-strong: rgba(12, 16, 14, 0.93);
-  --glass-border: rgba(244, 242, 236, 0.095);
-  --glass-specular: rgba(244, 242, 236, 0.16);
-  --border-hairline: #222B26;
-  --border-strong: #324038;
-  --grid-line: rgba(244, 242, 236, 0.032);
-  --grain-opacity: 0.035;
-
-  --ink-primary: #F4F2EC;
-  --ink-secondary: #8D9892;
-  --ink-muted: #5C6761;
-
-  --accent: #C8F169;
-  --accent-hover: #D6F688;
-  --accent-ink: #080A09;
-  --accent-soft: rgba(200, 241, 105, 0.11);
-  --accent-border: rgba(200, 241, 105, 0.35);
-
-  /* Colorblind-safe Okabe-Ito adapted series */
-  --series-1: #C8F169;
-  --series-2: #56B4E9;
-  --series-3: #E69F00;
-  --series-4: #E05252;
-
-  --status-ok: #5FD38D;
-  --status-warn: #E69F00;
-  --status-err: #E05252;
-  --status-info: #56B4E9;
-
-  --heat-pos-rgb: 200, 241, 105;
-  --heat-neg-rgb: 86, 180, 233;
-  --shadow-glass: 0 12px 32px rgba(0, 0, 0, 0.38);
-
-  color-scheme: dark;
-}
-
 :root,
 [data-theme="light"] {
   --bg-canvas: #F3F5F8;
@@ -88,6 +47,52 @@
 
   color-scheme: light;
 }
+
+[data-theme="dark"] {
+  --bg-canvas: #080A09;
+  --bg-recessed: #0E1210;
+  --bg-elevated: #141917;
+  --glass-bg: rgba(16, 21, 19, 0.72);
+  --glass-bg-strong: rgba(12, 16, 14, 0.93);
+  --glass-border: rgba(244, 242, 236, 0.095);
+  --glass-specular: rgba(244, 242, 236, 0.16);
+  --border-hairline: #222B26;
+  --border-strong: #324038;
+  --grid-line: rgba(244, 242, 236, 0.032);
+  --grain-opacity: 0.035;
+
+  --ink-primary: #F4F2EC;
+  --ink-secondary: #8D9892;
+  --ink-muted: #5C6761;
+
+  --accent: #C8F169;
+  --accent-hover: #D6F688;
+  --accent-ink: #080A09;
+  --accent-soft: rgba(200, 241, 105, 0.11);
+  --accent-border: rgba(200, 241, 105, 0.35);
+
+  /* Colorblind-safe Okabe-Ito adapted series */
+  --series-1: #C8F169;
+  --series-2: #56B4E9;
+  --series-3: #E69F00;
+  --series-4: #E05252;
+
+  --status-ok: #5FD38D;
+  --status-warn: #E69F00;
+  --status-err: #E05252;
+  --status-info: #56B4E9;
+
+  --heat-pos-rgb: 200, 241, 105;
+  --heat-neg-rgb: 86, 180, 233;
+  --shadow-glass: 0 12px 32px rgba(0, 0, 0, 0.38);
+
+  color-scheme: dark;
+}
+
+.theme-icon-sun { display: none; }
+.theme-icon-moon { display: block; }
+[data-theme="dark"] .theme-icon-sun { display: block; }
+[data-theme="dark"] .theme-icon-moon { display: none; }
 
 /* Base typography & surfaces */
 html {
