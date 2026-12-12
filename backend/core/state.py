@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
+import threading
+import time
 from typing import Any
 import uuid
 
@@ -88,7 +90,7 @@ class SessionState:
             "last_sweeps": dict(self.last_sweeps),
         }
         self.undo_stack.append(snapshot)
-        if len(self.undo_stack) > 20:
+        if len(self.undo_stack) > 10:
             self.undo_stack.pop(0)
 
         self.history.append({
@@ -166,19 +168,42 @@ def _clone_pipeline_dict(p: dict[str, Any]) -> dict[str, Any]:
 
 
 class SessionStore:
-    """In-memory store keyed by session_id (with default active session)."""
+    """Thread-safe in-memory store with TTL + LRU eviction to bound VPS RAM usage."""
 
-    def __init__(self) -> None:
+    def __init__(self, max_sessions: int = 20, ttl_seconds: int = 7200) -> None:
         self._sessions: dict[str, SessionState] = {}
+        self._last_seen: dict[str, float] = {}
+        self._lock = threading.Lock()
         self._default_id = "default"
+        self._max_sessions = max_sessions
+        self._ttl_seconds = ttl_seconds
+
+    def _evict_locked(self, now: float) -> None:
+        expired = [sid for sid, ts in self._last_seen.items() if now - ts > self._ttl_seconds]
+        for sid in expired:
+            self._sessions.pop(sid, None)
+            self._last_seen.pop(sid, None)
+        while len(self._sessions) > self._max_sessions:
+            oldest_sid = min(self._last_seen, key=self._last_seen.get)
+            self._sessions.pop(oldest_sid, None)
+            self._last_seen.pop(oldest_sid, None)
 
     def get(self, session_id: str | None = None) -> SessionState:
         sid = session_id or self._default_id
-        if sid not in self._sessions:
-            self._sessions[sid] = SessionState(session_id=sid)
-        return self._sessions[sid]
+        now = time.monotonic()
+        with self._lock:
+            self._evict_locked(now)
+            if sid not in self._sessions:
+                self._sessions[sid] = SessionState(session_id=sid)
+            self._last_seen[sid] = now
+            self._evict_locked(now)
+            return self._sessions[sid]
 
     def reset_session(self, session_id: str | None = None) -> SessionState:
         sid = session_id or self._default_id
-        self._sessions[sid] = SessionState(session_id=sid)
-        return self._sessions[sid]
+        now = time.monotonic()
+        with self._lock:
+            self._sessions[sid] = SessionState(session_id=sid)
+            self._last_seen[sid] = now
+            self._evict_locked(now)
+            return self._sessions[sid]
