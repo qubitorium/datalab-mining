@@ -1,0 +1,292 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   DATALAB DESIGN SYSTEM — DUAL THEME (OBSIDIAN ATELIER / SWISS ARCHIVAL GLASS)
+   Fonts: Archivo (Display) + IBM Plex Sans (UI) + IBM Plex Mono (Data)
+   Strict Bans: ZERO radio dots near titles, ZERO purple gradients, ZERO emojis
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #080A09;
+  --bg-recessed: #0E1210;
+  --bg-elevated: #141917;
+  --glass-bg: rgba(16, 21, 19, 0.72);
+  --glass-bg-strong: rgba(12, 16, 14, 0.93);
+  --glass-border: rgba(244, 242, 236, 0.095);
+  --glass-specular: rgba(244, 242, 236, 0.16);
+  --border-hairline: #222B26;
+  --border-strong: #324038;
+  --grid-line: rgba(244, 242, 236, 0.032);
+  --grain-opacity: 0.035;
+
+  --ink-primary: #F4F2EC;
+  --ink-secondary: #8D9892;
+  --ink-muted: #5C6761;
+
+  --accent: #C8F169;
+  --accent-hover: #D6F688;
+  --accent-ink: #080A09;
+  --accent-soft: rgba(200, 241, 105, 0.11);
+  --accent-border: rgba(200, 241, 105, 0.35);
+
+  /* Colorblind-safe Okabe-Ito adapted series */
+  --series-1: #C8F169;
+  --series-2: #56B4E9;
+  --series-3: #E69F00;
+  --series-4: #E05252;
+
+  --status-ok: #5FD38D;
+  --status-warn: #E69F00;
+  --status-err: #E05252;
+  --status-info: #56B4E9;
+
+  --heat-pos-rgb: 200, 241, 105;
+  --heat-neg-rgb: 86, 180, 233;
+  --shadow-glass: 0 12px 32px rgba(0, 0, 0, 0.38);
+
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg-canvas: #F3F5F8;
+  --bg-recessed: #E9EEF4;
+  --bg-elevated: #FFFFFF;
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-bg-strong: rgba(248, 250, 252, 0.94);
+  --glass-border: #D5DDE6;
+  --glass-specular: rgba(255, 255, 255, 0.95);
+  --border-hairline: #D5DDE6;
+  --border-strong: #B4C1D0;
+  --grid-line: rgba(10, 25, 47, 0.042);
+  --grain-opacity: 0.018;
+
+  --ink-primary: #0A192F;
+  --ink-secondary: #4B5D73;
+  --ink-muted: #7B8C9E;
+
+  --accent: #1D5BFF;
+  --accent-hover: #1448D6;
+  --accent-ink: #FFFFFF;
+  --accent-soft: rgba(29, 91, 255, 0.09);
+  --accent-border: rgba(29, 91, 255, 0.32);
+
+  /* Swiss high-contrast data series */
+  --series-1: #1D5BFF;
+  --series-2: #0D9488;
+  --series-3: #D97706;
+  --series-4: #DC2626;
+
+  --status-ok: #0D9488;
+  --status-warn: #D97706;
+  --status-err: #DC2626;
+  --status-info: #1D5BFF;
+
+  --heat-pos-rgb: 29, 91, 255;
+  --heat-neg-rgb: 13, 148, 136;
+  --shadow-glass: 0 8px 24px rgba(10, 25, 47, 0.06);
+
+  color-scheme: light;
+}
+
+/* Base typography & surfaces */
+html {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: 'Archivo', sans-serif;
+}
+
+.font-sans-ui {
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+.font-mono-data {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Architectural Drafting Grid */
+.drafting-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Film Grain SVG Overlay (tactile depth without gradient blobs) */
+.grain-overlay {
+  position: fixed;
+  inset: -50%;
+  z-index: 60;
+  pointer-events: none;
+  opacity: var(--grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain-drift 0.8s steps(1) infinite;
+  will-change: transform;
+}
+
+@keyframes grain-drift {
+  0% { transform: translate3d(0, 0, 0); }
+  25% { transform: translate3d(-4%, 3%, 0); }
+  50% { transform: translate3d(3%, -4%, 0); }
+  75% { transform: translate3d(-2%, -2%, 0); }
+  100% { transform: translate3d(4%, 2%, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grain-overlay {
+    animation: none;
+  }
+}
+
+/* Refractive Specular Frosted Glass (1px top specular rim) */
+.glass-plate {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 var(--glass-specular), var(--shadow-glass);
+}
+
+.glass-plate-strong {
+  background: var(--glass-bg-strong);
+  backdrop-filter: blur(24px) saturate(145%);
+  -webkit-backdrop-filter: blur(24px) saturate(145%);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 var(--glass-specular), var(--shadow-glass);
+}
+
+.recessed-plate {
+  background: var(--bg-recessed);
+  border: 1px solid var(--border-hairline);
+}
+
+/* Poster Display Scale */
+.hero-headline {
+  font-family: 'Archivo', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.65rem, min(8.6vw, 13.5vh), 7.75rem);
+  line-height: 0.91;
+  letter-spacing: -0.038em;
+  text-wrap: balance;
+}
+
+/* Precision Form Controls */
+.dl-input,
+.dl-select {
+  background: var(--bg-recessed);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-hairline);
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.dl-input:focus,
+.dl-select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.dl-btn-primary {
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: 6px;
+  padding: 0.625rem 1.125rem;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+  cursor: pointer;
+}
+
+.dl-btn-primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.dl-btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.dl-btn-ghost {
+  background: transparent;
+  color: var(--ink-primary);
+  border: 1px solid var(--border-hairline);
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 500;
+  font-size: 0.76rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-radius: 6px;
+  padding: 0.55rem 0.95rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+  cursor: pointer;
+}
+
+.dl-btn-ghost:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  background: var(--bg-recessed);
+}
+
+.dl-btn-ghost:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Custom Range Slider */
+input[type="range"].dl-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: var(--border-strong);
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type="range"].dl-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--accent);
+  cursor: pointer;
+  border: 1px solid var(--accent-ink);
+}
+
+/* Custom Subtle Scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 325" width="920" height="325">
+<style>
+  .sans { font-family: 'IBM Plex Sans', 'Noto Sans', sans-serif; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrainsMono NF', monospace; }
+  .disp { font-family: 'Archivo', 'IBM Plex Sans', sans-serif; }
+</style>
+<rect x="0" y="0" width="920" height="325" fill="#FFFFFF"/>
+<rect x="1" y="1" width="918" height="323" rx="6" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="1"/>
+<text x="20" y="25" class="mono" font-size="9.5" font-weight="700" fill="#1D5BFF">COURBES ROC &amp; AIRE SOUS LA COURBE (AUC) — COMPARAISON DES 4 CLASSIFIEURS</text>
+<line x1="20" y1="35" x2="900" y2="35" stroke="#D5DDE6" stroke-width="1"/>
+<rect x="20" y="46" width="284" height="262" rx="4" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="1"/>
+<text x="32" y="64" class="mono" font-size="8.3" font-weight="700" fill="#0A192F">A. Congrès US (vote.arff)</text>
+<text x="32" y="76" class="sans" font-size="7.4" fill="#4B5D73">Binaire — Split 75/25, purement catégoriel</text>
+<line x1="58" y1="250.0" x2="220" y2="250.0" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="58.0" y1="88" x2="58.0" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<text x="53" y="253.0" text-anchor="end" class="mono" font-size="6.8" fill="#6B7C93">0.0</text>
+<text x="58.0" y="261" text-anchor="middle" class="mono" font-size="6.8" fill="#6B7C93">0.0</text>
+<line x1="58" y1="209.5" x2="220" y2="209.5" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="98.5" y1="88" x2="98.5" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="58" y1="169.0" x2="220" y2="169.0" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="139.0" y1="88" x2="139.0" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<text x="53" y="172.0" text-anchor="end" class="mono" font-size="6.8" fill="#6B7C93">0.5</text>
+<text x="139.0" y="261" text-anchor="middle" class="mono" font-size="6.8" fill="#6B7C93">0.5</text>
+<line x1="58" y1="128.5" x2="220" y2="128.5" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="179.5" y1="88" x2="179.5" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="58" y1="88.0" x2="220" y2="88.0" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="220.0" y1="88" x2="220.0" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<text x="53" y="91.0" text-anchor="end" class="mono" font-size="6.8" fill="#6B7C93">1.0</text>
+<text x="220.0" y="261" text-anchor="middle" class="mono" font-size="6.8" fill="#6B7C93">1.0</text>
+<rect x="58" y="88" width="162" height="162" fill="none" stroke="#0A192F" stroke-width="0.9"/>
+<line x1="58" y1="250" x2="220" y2="88" stroke="#6B7C93" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="139.0" y="272" text-anchor="middle" class="mono" font-size="7" fill="#4B5D73">FPR (1 − Spécificité)</text>
+<text x="32" y="169.0" transform="rotate(-90 32 169.0)" text-anchor="middle" class="mono" font-size="7" fill="#4B5D73">TPR (Sensibilité)</text>
+<polyline fill="none" stroke="#1D5BFF" stroke-width="1.8" points="58.0,250.0 60.8,155.0 63.7,127.1 63.7,104.8 75.1,99.2 77.9,99.2 83.6,99.2 86.4,99.2 112.0,93.6 220.0,88.0"/>
+<line x1="32" y1="279" x2="42" y2="279" stroke="#1D5BFF" stroke-width="2"/>
+<text x="46" y="282" class="mono" font-size="7.3" fill="#0A192F">KNN: AUC=0.951</text>
+<polyline fill="none" stroke="#0D9488" stroke-width="1.8" points="58.0,250.0 58.0,244.4 58.0,238.8 60.8,238.8 60.8,227.7 63.7,227.7 63.7,216.5 63.7,205.3 63.7,188.6 66.5,188.6 66.5,115.9 69.4,115.9 69.4,110.3 75.1,110.3 75.1,99.2 97.8,99.2 97.8,93.6 106.3,93.6 109.2,88.0 194.4,88.0 202.9,88.0 220.0,88.0"/>
+<line x1="168" y1="279" x2="178" y2="279" stroke="#0D9488" stroke-width="2"/>
+<text x="182" y="282" class="mono" font-size="7.3" fill="#0A192F">NB: AUC=0.938</text>
+<polyline fill="none" stroke="#D97706" stroke-width="1.8" points="58.0,250.0 58.0,171.8 60.8,132.7 75.1,99.2 77.9,99.2 103.5,93.6 220.0,88.0"/>
+<line x1="32" y1="293" x2="42" y2="293" stroke="#D97706" stroke-width="2"/>
+<text x="46" y="296" class="mono" font-size="7.3" fill="#0A192F">C4.5: AUC=0.956</text>
+<polyline fill="none" stroke="#DC2626" stroke-width="1.8" points="58.0,250.0 58.0,171.8 60.8,132.7 75.1,99.2 77.9,99.2 103.5,93.6 220.0,88.0"/>
+<line x1="168" y1="293" x2="178" y2="293" stroke="#DC2626" stroke-width="2"/>
+<text x="182" y="296" class="mono" font-size="7.3" fill="#0A192F">CART: AUC=0.956</text>
+<rect x="318" y="46" width="284" height="262" rx="4" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="1"/>
+<text x="330" y="64" class="mono" font-size="8.3" font-weight="700" fill="#0A192F">B. Diabète Pima (diabete.csv)</text>
+<text x="330" y="76" class="sans" font-size="7.4" fill="#4B5D73">Binaire — Split 80/20, Z-Score sur Train</text>
+<line x1="356" y1="250.0" x2="518" y2="250.0" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="356.0" y1="88" x2="356.0" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<text x="351" y="253.0" text-anchor="end" class="mono" font-size="6.8" fill="#6B7C93">0.0</text>
+<text x="356.0" y="261" text-anchor="middle" class="mono" font-size="6.8" fill="#6B7C93">0.0</text>
+<line x1="356" y1="209.5" x2="518" y2="209.5" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="396.5" y1="88" x2="396.5" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="356" y1="169.0" x2="518" y2="169.0" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="437.0" y1="88" x2="437.0" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<text x="351" y="172.0" text-anchor="end" class="mono" font-size="6.8" fill="#6B7C93">0.5</text>
+<text x="437.0" y="261" text-anchor="middle" class="mono" font-size="6.8" fill="#6B7C93">0.5</text>
+<line x1="356" y1="128.5" x2="518" y2="128.5" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="477.5" y1="88" x2="477.5" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="356" y1="88.0" x2="518" y2="88.0" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="518.0" y1="88" x2="518.0" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<text x="351" y="91.0" text-anchor="end" class="mono" font-size="6.8" fill="#6B7C93">1.0</text>
+<text x="518.0" y="261" text-anchor="middle" class="mono" font-size="6.8" fill="#6B7C93">1.0</text>
+<rect x="356" y="88" width="162" height="162" fill="none" stroke="#0A192F" stroke-width="0.9"/>
+<line x1="356" y1="250" x2="518" y2="88" stroke="#6B7C93" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="437.0" y="272" text-anchor="middle" class="mono" font-size="7" fill="#4B5D73">FPR (1 − Spécificité)</text>
+<text x="330" y="169.0" transform="rotate(-90 330 169.0)" text-anchor="middle" class="mono" font-size="7" fill="#4B5D73">TPR (Sensibilité)</text>
+<polyline fill="none" stroke="#1D5BFF" stroke-width="1.8" points="356.0,250.0 356.0,241.0 359.2,232.0 364.1,205.0 367.3,202.0 373.8,184.0 377.1,163.0 381.9,148.0 396.5,133.0 404.6,124.0 424.0,115.0 428.9,109.0 446.7,103.0 467.8,91.0 492.1,91.0 518.0,88.0"/>
+<line x1="330" y1="279" x2="340" y2="279" stroke="#1D5BFF" stroke-width="2"/>
+<text x="344" y="282" class="mono" font-size="7.3" fill="#0A192F">KNN: AUC=0.801</text>
+<polyline fill="none" stroke="#0D9488" stroke-width="1.8" points="356.0,250.0 356.0,247.0 356.0,238.0 357.6,238.0 357.6,232.0 359.2,232.0 359.2,229.0 360.9,229.0 360.9,226.0 364.1,226.0 364.1,223.0 365.7,223.0 365.7,202.0 367.3,202.0 367.3,196.0 372.2,196.0 372.2,193.0 373.8,193.0 373.8,190.0 375.4,190.0 375.4,181.0 377.1,181.0 377.1,178.0 378.7,178.0 378.7,172.0 381.9,172.0 381.9,163.0 385.2,163.0 385.2,160.0 390.0,160.0 390.0,157.0 394.9,157.0 394.9,151.0 398.1,151.0 398.1,148.0 399.7,148.0 399.7,142.0 401.4,142.0 401.4,136.0 411.1,136.0 411.1,130.0 415.9,130.0 415.9,127.0 419.2,127.0 419.2,124.0 422.4,124.0 422.4,121.0 428.9,121.0 428.9,118.0 440.2,118.0 440.2,109.0 443.5,109.0 443.5,106.0 445.1,106.0 445.1,103.0 446.7,103.0 446.7,97.0 459.7,97.0 459.7,94.0 462.9,94.0 462.9,91.0 475.9,91.0 475.9,88.0 518.0,88.0"/>
+<line x1="466" y1="279" x2="476" y2="279" stroke="#0D9488" stroke-width="2"/>
+<text x="480" y="282" class="mono" font-size="7.3" fill="#0A192F">NB: AUC=0.769</text>
+<polyline fill="none" stroke="#D97706" stroke-width="1.8" points="356.0,250.0 362.5,235.0 369.0,205.0 394.9,127.0 459.7,94.0 485.6,88.0 518.0,88.0"/>
+<line x1="330" y1="293" x2="340" y2="293" stroke="#D97706" stroke-width="2"/>
+<text x="344" y="296" class="mono" font-size="7.3" fill="#0A192F">C4.5: AUC=0.794</text>
+<polyline fill="none" stroke="#DC2626" stroke-width="1.8" points="356.0,250.0 362.5,235.0 369.0,205.0 393.3,130.0 456.4,97.0 518.0,88.0"/>
+<line x1="466" y1="293" x2="476" y2="293" stroke="#DC2626" stroke-width="2"/>
+<text x="480" y="296" class="mono" font-size="7.3" fill="#0A192F">CART: AUC=0.784</text>
+<rect x="616" y="46" width="284" height="262" rx="4" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="1"/>
+<text x="628" y="64" class="mono" font-size="8.3" font-weight="700" fill="#0A192F">C. Immobilier (housing_data2.csv)</text>
+<text x="628" y="76" class="sans" font-size="7.4" fill="#4B5D73">3 classes (Micro-moyenne) — Split 80/20</text>
+<line x1="654" y1="250.0" x2="816" y2="250.0" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="654.0" y1="88" x2="654.0" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<text x="649" y="253.0" text-anchor="end" class="mono" font-size="6.8" fill="#6B7C93">0.0</text>
+<text x="654.0" y="261" text-anchor="middle" class="mono" font-size="6.8" fill="#6B7C93">0.0</text>
+<line x1="654" y1="209.5" x2="816" y2="209.5" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="694.5" y1="88" x2="694.5" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="654" y1="169.0" x2="816" y2="169.0" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="735.0" y1="88" x2="735.0" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<text x="649" y="172.0" text-anchor="end" class="mono" font-size="6.8" fill="#6B7C93">0.5</text>
+<text x="735.0" y="261" text-anchor="middle" class="mono" font-size="6.8" fill="#6B7C93">0.5</text>
+<line x1="654" y1="128.5" x2="816" y2="128.5" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="775.5" y1="88" x2="775.5" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="654" y1="88.0" x2="816" y2="88.0" stroke="#D5DDE6" stroke-width="0.6"/>
+<line x1="816.0" y1="88" x2="816.0" y2="250" stroke="#D5DDE6" stroke-width="0.6"/>
+<text x="649" y="91.0" text-anchor="end" class="mono" font-size="6.8" fill="#6B7C93">1.0</text>
+<text x="816.0" y="261" text-anchor="middle" class="mono" font-size="6.8" fill="#6B7C93">1.0</text>
+<rect x="654" y="88" width="162" height="162" fill="none" stroke="#0A192F" stroke-width="0.9"/>
+<line x1="654" y1="250" x2="816" y2="88" stroke="#6B7C93" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="735.0" y="272" text-anchor="middle" class="mono" font-size="7" fill="#4B5D73">FPR (1 − Spécificité)</text>
+<text x="628" y="169.0" transform="rotate(-90 628 169.0)" text-anchor="middle" class="mono" font-size="7" fill="#4B5D73">TPR (Sensibilité)</text>
+<polyline fill="none" stroke="#1D5BFF" stroke-width="1.8" points="654.0,250.0 654.0,247.0 654.7,245.5 657.0,242.6 661.4,230.7 669.6,217.3 675.5,198.0 688.2,180.1 693.4,165.3 706.0,156.4 724.6,140.0 758.0,128.1 779.6,110.3 798.9,99.9 809.3,93.9 815.3,88.0 816.0,88.0"/>
+<line x1="628" y1="279" x2="638" y2="279" stroke="#1D5BFF" stroke-width="2"/>
+<text x="642" y="282" class="mono" font-size="7.3" fill="#0A192F">KNN: AUC=0.643</text>
+<polyline fill="none" stroke="#0D9488" stroke-width="1.8" points="654.0,250.0 654.0,248.5 654.0,245.5 655.5,245.5 656.2,244.1 656.2,239.6 657.7,239.6 657.7,238.1 659.2,236.6 661.4,236.6 661.4,233.7 662.2,233.7 662.9,232.2 662.9,229.2 666.6,229.2 666.6,226.2 668.1,221.8 670.3,221.8 670.3,220.3 672.6,220.3 673.3,218.8 673.3,217.3 676.3,217.3 676.3,214.3 677.0,211.4 678.5,211.4 678.5,208.4 679.3,208.4 680.0,206.9 680.0,203.9 680.7,203.9 680.7,202.4 681.5,200.9 683.7,200.9 683.7,199.5 684.5,199.5 685.9,196.5 685.9,192.0 687.4,192.0 687.4,190.5 688.2,189.1 691.9,189.1 691.9,187.6 695.6,187.6 697.8,186.1 697.8,184.6 698.6,184.6 698.6,181.6 700.1,180.1 702.3,180.1 702.3,177.2 703.1,177.2 703.8,171.2 703.8,169.7 704.5,169.7 704.5,168.3 708.3,165.3 709.7,165.3 709.7,162.3 713.5,162.3 715.7,160.8 715.7,159.3 716.4,159.3 716.4,157.9 722.4,156.4 729.1,156.4 729.1,154.9 729.8,154.9 730.5,153.4 730.5,151.9 731.3,151.9 731.3,150.4 733.5,148.9 735.0,148.9 735.0,144.5 736.5,144.5 742.4,143.0 742.4,141.5 743.2,141.5 743.2,140.0 744.7,134.1 747.6,134.1 747.6,132.6 748.4,132.6 756.5,131.1 756.5,128.1 757.3,128.1 757.3,126.6 758.0,123.7 758.8,123.7 758.8,122.2 760.3,122.2 762.5,120.7 762.5,119.2 764.7,119.2 764.7,117.7 769.9,116.2 774.4,116.2 774.4,113.3 775.9,113.3 777.4,111.8 777.4,110.3 778.1,110.3 778.1,108.8 781.1,107.3 788.5,107.3 788.5,101.4 789.3,101.4 790.0,99.9 790.0,98.4 795.9,98.4 795.9,96.9 799.7,95.4 800.4,95.4 800.4,93.9 801.1,93.9 804.1,92.5 804.1,89.5 813.8,89.5 816.0,88.0"/>
+<line x1="764" y1="279" x2="774" y2="279" stroke="#0D9488" stroke-width="2"/>
+<text x="778" y="282" class="mono" font-size="7.3" fill="#0A192F">NB: AUC=0.608</text>
+<polyline fill="none" stroke="#D97706" stroke-width="1.8" points="654.0,250.0 654.0,247.0 656.2,241.1 664.4,221.8 665.9,217.3 683.7,183.1 685.9,183.1 695.6,171.2 704.5,157.9 704.5,153.4 717.2,147.5 722.4,147.5 749.9,132.6 762.5,122.2 764.7,119.2 766.9,119.2 791.5,98.4 795.2,98.4 810.1,92.5 813.0,88.0 816.0,88.0"/>
+<line x1="628" y1="293" x2="638" y2="293" stroke="#D97706" stroke-width="2"/>
+<text x="642" y="296" class="mono" font-size="7.3" fill="#0A192F">C4.5: AUC=0.645</text>
+<polyline fill="none" stroke="#DC2626" stroke-width="1.8" points="654.0,250.0 657.7,242.6 659.2,236.6 678.5,196.5 683.0,181.6 685.2,181.6 694.1,175.7 703.8,163.8 712.7,150.4 713.5,150.4 713.5,146.0 726.1,140.0 756.5,122.2 758.8,119.2 761.0,119.2 790.0,98.4 793.7,98.4 798.9,93.9 804.9,91.0 815.3,88.0 816.0,88.0"/>
+<line x1="764" y1="293" x2="774" y2="293" stroke="#DC2626" stroke-width="2"/>
+<text x="778" y="296" class="mono" font-size="7.3" fill="#0A192F">CART: AUC=0.653</text>
+</svg>

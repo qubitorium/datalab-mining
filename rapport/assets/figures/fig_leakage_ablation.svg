@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320">
+<style>
+  .sans { font-family: 'IBM Plex Sans', 'Noto Sans', sans-serif; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrainsMono NF', monospace; }
+  .disp { font-family: 'Archivo', 'IBM Plex Sans', sans-serif; }
+</style>
+<rect x="0" y="0" width="920" height="320" fill="#FFFFFF"/>
+<rect x="1" y="1" width="918" height="318" rx="6" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="1"/>
+<text x="20" y="25" class="mono" font-size="9.5" font-weight="700" fill="#0D9488">PREUVE EMPIRIQUE ZÉRO DATA LEAKAGE — STANDARDISATION FIT(TRAIN) &amp; ABLATION MULTI-SEEDS</text>
+<line x1="20" y1="35" x2="900" y2="35" stroke="#D5DDE6" stroke-width="1"/>
+<rect x="20" y="48" width="445" height="254" rx="4" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="1"/>
+<text x="34" y="68" class="mono" font-size="8.3" font-weight="700" fill="#0A192F">A. ÉCARTS μ ET σ SUR TEST APRÈS Z-SCORE APPRIS SUR TRAIN</text>
+<text x="34" y="81" class="sans" font-size="7.7" fill="#4B5D73">Train vérifie exactement μ=0.000 et σ=1.000 ; Test conserve sa dérive naturelle (preuve zéro fuite)</text>
+<line x1="250" y1="98" x2="250" y2="280" stroke="#1D5BFF" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="250" y="294" text-anchor="middle" class="mono" font-size="7.3" fill="#1D5BFF">μ_train = 0.000</text>
+<text x="34" y="119" class="mono" font-size="8" font-weight="600" fill="#0A192F">price</text>
+<rect x="250.0" y="109" width="6.1" height="14" rx="2" fill="#0D9488" opacity="0.85"/>
+<text x="261.1" y="119" text-anchor="start" class="mono" font-size="7.5" fill="#0A192F">μ=+0.022 | σ=0.991</text>
+<text x="34" y="149" class="mono" font-size="8" font-weight="600" fill="#0A192F">area</text>
+<rect x="239.8" y="139" width="10.2" height="14" rx="2" fill="#D97706" opacity="0.85"/>
+<text x="234.8" y="149" text-anchor="end" class="mono" font-size="7.5" fill="#0A192F">μ=-0.037 | σ=0.945</text>
+<text x="34" y="179" class="mono" font-size="8" font-weight="600" fill="#0A192F">bedrooms</text>
+<rect x="250.0" y="169" width="26.3" height="14" rx="2" fill="#0D9488" opacity="0.85"/>
+<text x="281.3" y="179" text-anchor="start" class="mono" font-size="7.5" fill="#0A192F">μ=+0.094 | σ=0.991</text>
+<text x="34" y="209" class="mono" font-size="8" font-weight="600" fill="#0A192F">bathrooms</text>
+<rect x="250.0" y="199" width="58.7" height="14" rx="2" fill="#0D9488" opacity="0.85"/>
+<text x="313.7" y="209" text-anchor="start" class="mono" font-size="7.5" fill="#0A192F">μ=+0.210 | σ=1.138</text>
+<text x="34" y="239" class="mono" font-size="8" font-weight="600" fill="#0A192F">stories</text>
+<rect x="250.0" y="229" width="31.3" height="14" rx="2" fill="#0D9488" opacity="0.85"/>
+<text x="286.3" y="239" text-anchor="start" class="mono" font-size="7.5" fill="#0A192F">μ=+0.112 | σ=1.102</text>
+<text x="34" y="269" class="mono" font-size="8" font-weight="600" fill="#0A192F">parking</text>
+<rect x="250.0" y="259" width="23.5" height="14" rx="2" fill="#0D9488" opacity="0.85"/>
+<text x="278.5" y="269" text-anchor="start" class="mono" font-size="7.5" fill="#0A192F">μ=+0.084 | σ=1.135</text>
+<rect x="480" y="48" width="420" height="254" rx="4" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="1"/>
+<text x="494" y="68" class="mono" font-size="8.3" font-weight="700" fill="#0A192F">B. ABLATION : FIT GLOBAL (FUITE) vs FIT TRAIN (DATALAB)</text>
+<text x="494" y="81" class="sans" font-size="7.7" fill="#4B5D73">diabete.csv (12% NaN simulés, KNN k=9) — biais |μ_test| sur 6 seeds</text>
+<line x1="532" y1="256.0" x2="876" y2="256.0" stroke="#D5DDE6" stroke-width="0.7"/>
+<text x="526" y="259.0" text-anchor="end" class="mono" font-size="7.2" fill="#6B7C93">0.00</text>
+<line x1="532" y1="218.0" x2="876" y2="218.0" stroke="#D5DDE6" stroke-width="0.7"/>
+<text x="526" y="221.0" text-anchor="end" class="mono" font-size="7.2" fill="#6B7C93">0.04</text>
+<line x1="532" y1="180.0" x2="876" y2="180.0" stroke="#D5DDE6" stroke-width="0.7"/>
+<text x="526" y="183.0" text-anchor="end" class="mono" font-size="7.2" fill="#6B7C93">0.08</text>
+<line x1="532" y1="142.0" x2="876" y2="142.0" stroke="#D5DDE6" stroke-width="0.7"/>
+<text x="526" y="145.0" text-anchor="end" class="mono" font-size="7.2" fill="#6B7C93">0.12</text>
+<line x1="532" y1="104.0" x2="876" y2="104.0" stroke="#D5DDE6" stroke-width="0.7"/>
+<text x="526" y="107.0" text-anchor="end" class="mono" font-size="7.2" fill="#6B7C93">0.16</text>
+<rect x="542.3" y="181.3" width="18" height="74.7" rx="2" fill="#0D9488"/>
+<rect x="563.3" y="196.1" width="18" height="59.9" rx="2" fill="#DC2626"/>
+<text x="561.3" y="270" text-anchor="middle" class="mono" font-size="7.5" fill="#0A192F">s=7</text>
+<rect x="599.7" y="179.0" width="18" height="77.0" rx="2" fill="#0D9488"/>
+<rect x="620.7" y="194.8" width="18" height="61.2" rx="2" fill="#DC2626"/>
+<text x="618.7" y="270" text-anchor="middle" class="mono" font-size="7.5" fill="#0A192F">s=13</text>
+<rect x="657.0" y="160.8" width="18" height="95.2" rx="2" fill="#0D9488"/>
+<rect x="678.0" y="179.6" width="18" height="76.4" rx="2" fill="#DC2626"/>
+<text x="676.0" y="270" text-anchor="middle" class="mono" font-size="7.5" fill="#0A192F">s=21</text>
+<rect x="714.3" y="209.7" width="18" height="46.3" rx="2" fill="#0D9488"/>
+<rect x="735.3" y="219.5" width="18" height="36.5" rx="2" fill="#DC2626"/>
+<text x="733.3" y="270" text-anchor="middle" class="mono" font-size="7.5" fill="#0A192F">s=42</text>
+<rect x="771.7" y="184.3" width="18" height="71.7" rx="2" fill="#0D9488"/>
+<rect x="792.7" y="198.6" width="18" height="57.4" rx="2" fill="#DC2626"/>
+<text x="790.7" y="270" text-anchor="middle" class="mono" font-size="7.5" fill="#0A192F">s=77</text>
+<rect x="829.0" y="199.8" width="18" height="56.2" rx="2" fill="#0D9488"/>
+<rect x="850.0" y="210.2" width="18" height="45.8" rx="2" fill="#DC2626"/>
+<text x="848.0" y="270" text-anchor="middle" class="mono" font-size="7.5" fill="#0A192F">s=99</text>
+<text x="494" y="180.0" transform="rotate(-90 494 180.0)" text-anchor="middle" class="mono" font-size="7.5" fill="#4B5D73">|μ_test| moyen</text>
+<rect x="534" y="276" width="10" height="8" rx="1" fill="#0D9488"/>
+<text x="548" y="283" class="sans" font-size="7.8" fill="#0A192F">DataLab Anti-Leakage (Test isolé)</text>
+<rect x="724" y="276" width="10" height="8" rx="1" fill="#DC2626"/>
+<text x="738" y="283" class="sans" font-size="7.8" fill="#0A192F">Fit Global (Test contaminé)</text>
+</svg>

@@ -1,0 +1,20 @@
+[project]
+name = "datalab-backend"
+version = "1.0.0"
+description = "Backend Flask et pipeline ML anti-data-leakage pour DataLab (M1 HPC Data Mining)"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "flask>=3.1.0",
+    "flask-cors>=5.0.0",
+    "pandas>=2.2.3",
+    "numpy>=2.1.0",
+    "scikit-learn>=1.6.0",
+    "scipy>=1.14.0",
+    "openpyxl>=3.1.5",
+    "liac-arff>=2.5.0",
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+

@@ -1,0 +1,39 @@
+# === AI / Agent & Course Context Exclusions (Never commit) ===
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+PROMPTS.md
+.cursor/
+.cursorrules
+.agents/
+.claude/
+.opencode/
+.codex/
+agent-context/
+
+# === Python / uv ===
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.ruff_cache/
+
+# === Frontend / Astro / Node ===
+frontend/node_modules/
+frontend/dist/
+frontend/.astro/
+node_modules/
+npm-debug.log*
+.env
+.env.*
+
+# === OS / Editors ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

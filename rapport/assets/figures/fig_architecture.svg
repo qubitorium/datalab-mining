@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410">
+<style>
+  .sans { font-family: 'IBM Plex Sans', 'Noto Sans', sans-serif; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrainsMono NF', monospace; }
+  .disp { font-family: 'Archivo', 'IBM Plex Sans', sans-serif; }
+</style>
+<rect x="0" y="0" width="920" height="410" fill="#FFFFFF"/>
+<rect x="1" y="1" width="918" height="408" rx="6" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="1"/>
+<text x="20" y="26" class="mono" font-size="10" font-weight="700" fill="#1D5BFF" letter-spacing="1.2">ARCHITECTURE FULL-STACK &amp; MACHINE À ÉTATS ANTI-DATA-LEAKAGE</text>
+<line x1="20" y1="36" x2="900" y2="36" stroke="#D5DDE6" stroke-width="1"/>
+<rect x="20" y="48" width="880" height="74" rx="5" fill="#FFFFFF" stroke="#0A192F" stroke-width="1.3"/>
+<rect x="20" y="48" width="6" height="74" rx="2" fill="#0A192F"/>
+<text x="38" y="68" class="mono" font-size="9.5" font-weight="700" fill="#0A192F">COUCHE PRÉSENTATION — ASTRO 5 + PREACT ISLANDS + TAILWIND V4 (COMPILÉ DANS frontend/dist)</text>
+<rect x="38" y="77" width="134" height="35" rx="3" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="0.9"/>
+<text x="46" y="91" class="mono" font-size="8.5" font-weight="700" fill="#0A192F">01 / Import</text>
+<text x="46" y="104" class="sans" font-size="8" fill="#4B5D73">Drag &amp; Drop 8 formats</text>
+<rect x="180" y="77" width="134" height="35" rx="3" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="0.9"/>
+<text x="188" y="91" class="mono" font-size="8.5" font-weight="700" fill="#0A192F">02 / EDA</text>
+<text x="188" y="104" class="sans" font-size="8" fill="#4B5D73">Corrélation &amp; Boxplots</text>
+<rect x="322" y="77" width="134" height="35" rx="3" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="0.9"/>
+<text x="330" y="91" class="mono" font-size="8.5" font-weight="700" fill="#0A192F">03 / Prétraite.</text>
+<text x="330" y="104" class="sans" font-size="8" fill="#4B5D73">Bouclier Anti-Leakage</text>
+<rect x="464" y="77" width="134" height="35" rx="3" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="0.9"/>
+<text x="472" y="91" class="mono" font-size="8.5" font-weight="700" fill="#0A192F">04 / Classif.</text>
+<text x="472" y="104" class="sans" font-size="8" fill="#4B5D73">KNN, NB, C4.5, CART</text>
+<rect x="606" y="77" width="134" height="35" rx="3" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="0.9"/>
+<text x="614" y="91" class="mono" font-size="8.5" font-weight="700" fill="#0A192F">05 / Éval.</text>
+<text x="614" y="104" class="sans" font-size="8" fill="#4B5D73">ROC + ACP 2D/3D</text>
+<rect x="748" y="77" width="134" height="35" rx="3" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="0.9"/>
+<text x="756" y="91" class="mono" font-size="8.5" font-weight="700" fill="#0A192F">06 / Prédict.</text>
+<text x="756" y="104" class="sans" font-size="8" fill="#4B5D73">Temps réel &amp; Lots</text>
+<line x1="460" y1="122" x2="460" y2="146" stroke="#1D5BFF" stroke-width="1.8"/>
+<polygon points="455,141 465,141 460,148" fill="#1D5BFF"/>
+<polygon points="455,128 465,128 460,121" fill="#1D5BFF"/>
+<rect x="255" y="126" width="410" height="17" rx="8" fill="#1D5BFF"/>
+<text x="460" y="138" text-anchor="middle" class="mono" font-size="8.2" font-weight="600" fill="#FFFFFF">API REST JSON / MULTIPART — 24 ROUTES /api/* + X-Session-Id (PORT 5000)</text>
+<rect x="20" y="152" width="880" height="152" rx="5" fill="#FFFFFF" stroke="#1D5BFF" stroke-width="1.3"/>
+<rect x="20" y="152" width="6" height="152" rx="2" fill="#1D5BFF"/>
+<text x="38" y="172" class="mono" font-size="9.5" font-weight="700" fill="#1D5BFF">MOTEUR SCIENTIFIQUE PYTHON 3.12 / FLASK — PIPELINE VERROUILLÉ SANS FUITE DE DONNÉES</text>
+<rect x="38" y="184" width="210" height="106" rx="4" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="1"/>
+<text x="48" y="200" class="mono" font-size="8.5" font-weight="700" fill="#0A192F">PHASE A — PRÉ-SPLIT</text>
+<text x="48" y="213" class="mono" font-size="7.5" fill="#4B5D73">(0 statistique apprise)</text>
+<text x="48" y="230" class="sans" font-size="8.2" fill="#0A192F">• io_loader.py (CSV/XLSX/ARFF/ZIP)</text>
+<text x="48" y="244" class="sans" font-size="8.2" fill="#0A192F">• Typage &amp; downcast mémoire</text>
+<text x="48" y="258" class="sans" font-size="8.2" fill="#0A192F">• Suppression colinéaires / ID</text>
+<text x="48" y="272" class="sans" font-size="8.2" fill="#0A192F">• Doublons &amp; casse catégorielle</text>
+<line x1="248" y1="237" x2="274" y2="237" stroke="#0A192F" stroke-width="1.5"/>
+<polygon points="270,233 270,241 277,237" fill="#0A192F"/>
+<rect x="278" y="184" width="150" height="106" rx="4" fill="#EEF4FF" stroke="#1D5BFF" stroke-width="1.8"/>
+<text x="353" y="201" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#1D5BFF">PHASE B — BARRIÈRE</text>
+<text x="353" y="216" text-anchor="middle" class="mono" font-size="8" font-weight="700" fill="#0A192F">split_locked = True</text>
+<line x1="292" y1="224" x2="414" y2="224" stroke="#1D5BFF" stroke-width="0.8" stroke-dasharray="3,2"/>
+<text x="353" y="240" text-anchor="middle" class="sans" font-size="8" fill="#0A192F">Split stratifié 70–80%</text>
+<text x="353" y="253" text-anchor="middle" class="sans" font-size="8" fill="#0A192F">Capture schéma brut</text>
+<text x="353" y="266" text-anchor="middle" class="sans" font-size="8" fill="#0A192F">Train / Test isolés</text>
+<text x="353" y="279" text-anchor="middle" class="sans" font-size="8" fill="#0A192F">LabelEncoder sur y</text>
+<line x1="428" y1="237" x2="454" y2="237" stroke="#0D9488" stroke-width="1.5"/>
+<polygon points="450,233 450,241 457,237" fill="#0D9488"/>
+<rect x="458" y="184" width="224" height="106" rx="4" fill="#ECFDF5" stroke="#0D9488" stroke-width="1.4"/>
+<text x="468" y="200" class="mono" font-size="8.5" font-weight="700" fill="#0D9488">PHASE C — FIT(X_TRAIN) UNIQUEMENT</text>
+<text x="468" y="213" class="mono" font-size="7.5" fill="#4B5D73">.transform() appliqué sur Test</text>
+<text x="468" y="230" class="sans" font-size="8.2" fill="#0A192F">1. Imputation (Médiane/Moy. + Mode)</text>
+<text x="468" y="244" class="sans" font-size="8.2" fill="#0A192F">2. Outliers IQR (AVANT normalisation)</text>
+<text x="468" y="258" class="sans" font-size="8.2" fill="#0A192F">3. Encodage (Binaire / Label / OHE)</text>
+<text x="468" y="272" class="sans" font-size="8.2" fill="#0A192F">4. Scaling Z-Score / MinMax (num. seul)</text>
+<line x1="682" y1="237" x2="704" y2="237" stroke="#0A192F" stroke-width="1.5"/>
+<polygon points="700,233 700,241 707,237" fill="#0A192F"/>
+<rect x="708" y="184" width="176" height="106" rx="4" fill="#F3F5F8" stroke="#D5DDE6" stroke-width="1"/>
+<text x="718" y="200" class="mono" font-size="8.5" font-weight="700" fill="#0A192F">MODÈLES &amp; INFÉRENCE</text>
+<text x="718" y="213" class="mono" font-size="7.5" fill="#4B5D73">classifiers.py</text>
+<text x="718" y="230" class="sans" font-size="8.2" fill="#0A192F">• KNN (CV=5) &amp; Naïve Bayes</text>
+<text x="718" y="244" class="sans" font-size="8.2" fill="#0A192F">• C4.5 (Entropie) &amp; CART</text>
+<text x="718" y="258" class="sans" font-size="8.2" fill="#0A192F">• PCA(3) fit sur Train seul</text>
+<text x="718" y="272" class="sans" font-size="8.2" fill="#0A192F">• transform_single_row()</text>
+<rect x="20" y="316" width="880" height="76" rx="5" fill="#EBF0F5" stroke="#D5DDE6" stroke-width="1"/>
+<rect x="20" y="316" width="6" height="76" rx="2" fill="#0D9488"/>
+<text x="38" y="336" class="mono" font-size="9" font-weight="700" fill="#0D9488">ÉTAT DE SESSION ISOLÉ (state.py) &amp; GARANTIES DE ROBUSTESSE</text>
+<rect x="38" y="346" width="204" height="36" rx="3" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="0.9"/>
+<text x="48" y="361" class="mono" font-size="8.2" font-weight="600" fill="#0A192F">SessionStore Multi-Clients</text>
+<text x="48" y="374" class="sans" font-size="7.8" fill="#4B5D73">Isolation par X-Session-Id</text>
+<rect x="252" y="346" width="204" height="36" rx="3" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="0.9"/>
+<text x="262" y="361" class="mono" font-size="8.2" font-weight="600" fill="#0A192F">Undo Stack (20 états)</text>
+<text x="262" y="374" class="sans" font-size="7.8" fill="#4B5D73">Deep-copy + journal horodaté</text>
+<rect x="466" y="346" width="204" height="36" rx="3" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="0.9"/>
+<text x="476" y="361" class="mono" font-size="8.2" font-weight="600" fill="#0A192F">Invalidation Automatique</text>
+<text x="476" y="374" class="sans" font-size="7.8" fill="#4B5D73">Modèles purgés si pipeline modifié</text>
+<rect x="680" y="346" width="204" height="36" rx="3" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="0.9"/>
+<text x="690" y="361" class="mono" font-size="8.2" font-weight="600" fill="#0A192F">Exports Autonomes</text>
+<text x="690" y="374" class="sans" font-size="7.8" fill="#4B5D73">CSV nettoyé + Rapport HTML/JSON</text>
+</svg>
