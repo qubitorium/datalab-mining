@@ -6,7 +6,6 @@
    Strict Bans: ZERO radio dots near titles, ZERO purple gradients, ZERO emojis
    ========================================================================== */
 
-:root,
 [data-theme="dark"] {
   --bg-canvas: #080A09;
   --bg-recessed: #0E1210;
@@ -48,6 +47,7 @@
   color-scheme: dark;
 }
 
+:root,
 [data-theme="light"] {
   --bg-canvas: #F3F5F8;
   --bg-recessed: #E9EEF4;

@@ -248,12 +248,12 @@ const quickSamples = [
     // Theme toggle sync
     const btn = document.getElementById('theme-toggle-btn');
     const updateLabel = () => {
-      const t = document.documentElement.getAttribute('data-theme') || 'dark';
+      const t = document.documentElement.getAttribute('data-theme') || 'light';
       if (btn) btn.textContent = t === 'dark' ? 'Thème Clair' : 'Thème Sombre';
     };
     updateLabel();
     btn?.addEventListener('click', () => {
-      const cur = document.documentElement.getAttribute('data-theme') || 'dark';
+      const cur = document.documentElement.getAttribute('data-theme') || 'light';
       const next = cur === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
       try { localStorage.setItem('datalab-theme', next); } catch {}

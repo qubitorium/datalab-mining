@@ -21,7 +21,7 @@ const STEPS: { id: StepId; code: string; label: string }[] = [
 
 export function Workbench() {
   const [step, setStep] = useState<StepId>(1);
-  const [theme, setTheme] = useState<'dark' | 'light'>('dark');
+  const [theme, setTheme] = useState<'dark' | 'light'>('light');
   const [samples, setSamples] = useState<SampleDataset[]>([]);
   const [overview, setOverview] = useState<EdaOverview | null>(null);
   const [status, setStatus] = useState<PipelineStatus | null>(null);
@@ -30,7 +30,7 @@ export function Workbench() {
   const [toast, setToast] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
 
   useEffect(() => {
-    const cur = (document.documentElement.getAttribute('data-theme') as 'dark' | 'light') || 'dark';
+    const cur = (document.documentElement.getAttribute('data-theme') as 'dark' | 'light') || 'light';
     setTheme(cur);
 
     // Fetch sample catalog & check URL query ?sample=
